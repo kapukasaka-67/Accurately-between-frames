@@ -1,0 +1,25 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android32": "2.2091",
+    "android64": "2.2091",
+    "mac": "2.2091"
+  },
+  "version": "v1.0.0",
+  "id": "yourname.input-buffer",
+  "name": "Input Buffer",
+  "developer": "yourname",
+  "description": "Buffers jump clicks pressed just before landing so they register on touchdown.",
+  "settings": {
+    "window": {
+      "type": "float",
+      "name": "Buffer window (ms)",
+      "description": "How long a click made in the air is remembered.",
+      "default": 100,
+      "min": 10,
+      "max": 300,
+      "control": { "slider": true, "input": true }
+    }
+  }
+}
